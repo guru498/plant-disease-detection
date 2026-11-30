@@ -1,0 +1,9 @@
+opencv-python-headless
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+tensorflow>=2.9
+streamlit
+scikit-image
